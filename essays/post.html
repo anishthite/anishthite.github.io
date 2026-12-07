@@ -19,69 +19,36 @@
 
 
 
-  <link href="../css/paper.css" rel="stylesheet" type="text/css" />
+  <link href="../css/site.css" rel="stylesheet" type="text/css" />
 
   <!-- Markdown renderer + sanitizer -->
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.7/dist/purify.min.js"></script>
 </head>
 
-<body id="page-top" class="bg-stone-50 text-stone-900 font-sans">
-  <!-- NAV -->
-  <nav id="mainNav" class="fixed top-0 w-full bg-stone-800 text-stone-100 z-50 shadow-lg">
-    <div class="container mx-auto px-4">
-        <div class="flex justify-between items-center py-4">
-            <button type="button" class="md:hidden text-white" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                <span class="sr-only">Toggle navigation</span> Menu <i class="fa fa-bars"></i>
-            </button>
-            <a class="text-stone-100 text-xl font-semibold font-adlam" href="../index.html#page-top">Anish Thite</a>
-            
-            <div class="hidden md:block" id="bs-example-navbar-collapse-1">
-                <ul class="flex space-x-6">
-                    <li>
-                        <a href="../about.html" class="text-stone-100 hover:text-stone-300 hover:underline transition-colors font-adlam">About</a>
-                    </li> 
-                    <li>
-                        <a href="../projects.html" class="text-stone-100 hover:text-stone-300 hover:underline transition-colors font-adlam">Projects</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</nav>
+<body id="page-top">
+  <main>
+    <header class="site-header">
+      <p class="name"><a href="../index.html">Anish Thite</a></p>
+      <nav class="jump" aria-label="Site">
+        <a href="../about.html">about</a>
+        <a href="../projects.html">projects</a>
+        <a href="https://github.com/anishthite">github</a>
+        <a href="mailto:anishthite@gmail.com">email</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=HYCsOdoAAAAJ">scholar</a>
+        <a href="https://linkedin.com/in/anishthite/">linkedin</a>
+        <a href="https://twitter.com/anishthite">x</a>
+      </nav>
+    </header>
 
-  <!-- Spacer to clear fixed nav -->
-  <div class="pt-16"></div>
+    <h1 id="page-title" class="page-title page-head">Loading…</h1>
+    <p id="page-date"></p>
+    <div id="include"><p>Loading content…</p></div>
 
-  <!-- MAIN -->
-  <section id="main" class="py-8">
-    <div class="container mx-auto px-4">
-      <div class="text-center mb-6">
-        <h1 id="page-title" class="text-4xl font-bold text-stone-900 font-adlam">Loading…</h1>
-        <p id="page-date" class="text-sm mt-2 text-stone-500"></p>
-      </div>
+    <noscript><p class="err">This page requires JavaScript to render Markdown content.</p></noscript>
 
-      <div id="include" class="prose prose-stone mx-auto max-w-3xl leading-relaxed">
-        <p>Loading content…</p>
-      </div>
-    </div>
-  </section>
-
-  <noscript>
-    <div class="container mx-auto px-4 text-center">
-      <div class="bg-red-50 border border-red-200 text-red-700 p-4 rounded-lg inline-block">
-        <i class="fa fa-exclamation-triangle mr-2"></i>
-        This page requires JavaScript to render Markdown content.
-      </div>
-    </div>
-  </noscript>
-
-  <!-- Footer -->
-  <footer class="py-8 mt-12 bg-stone-100">
-    <div class="container mx-auto px-4 text-center text-stone-600 text-sm">
-      <p>&copy; 2023 Anish Thite. All rights reserved.</p>
-    </div>
-  </footer>
+    <footer><p>&copy; 2023 Anish Thite. All rights reserved.</p></footer>
+  </main>
 
   <!-- GH Pages–safe script: relative paths only, same-origin only -->
   <script>

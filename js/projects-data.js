@@ -1,6 +1,7 @@
 window.siteProjects = [
   {
     title: "Playscape",
+    kind: "experiments",
     period: "2025-2026",
     type: "AI game platform",
     url: "https://www.playscape.gg/",
@@ -453,6 +454,7 @@ window.siteProjects = [
   },
   {
     title: "Team 8370A robotics",
+    kind: "experiments",
     period: "2019",
     type: "Robotics",
     url: "https://github.com/anishthite/team8370A",

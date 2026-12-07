@@ -7,77 +7,40 @@
   <title>Anish Thite - About</title>
   <meta name="description" content="About Anish Thite: software builder working on agent tools, playful software, interactive explainers, and AI-adjacent systems.">
   <link rel="icon" href="data:,">
-  <link href="css/paper.css" rel="stylesheet" type="text/css">
-  <style>
-    body.about-page { --measure: 980px; }
-    .about-main { padding: 42px 0 72px; }
-    .about-hero { max-width: 760px; padding-bottom: 34px; }
-    .link-stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .link-stack a { border: 1px solid var(--rule); padding: 5px 9px; text-decoration: none !important; }
-    .about-kicker, .about-meta { color: var(--accent); font-size: .9rem; text-transform: uppercase; }
-    .about-lede { color: var(--muted) !important; font-size: 1.28rem; max-width: 720px !important; }
-    .about-section { border-top: 1px solid var(--rule); padding: 28px 0; }
-    .thread-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    .thread-card, .cv-panel, .cv-entry { border: 1px solid var(--rule); padding: 14px; background: transparent; }
-    .about-list { columns: 2; column-gap: 34px; padding-left: 1.1rem !important; }
-    .cv-contact { color: var(--muted) !important; }
-    .cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
-    .cv-panel p, .cv-entry p { margin-bottom: .45rem; }
-    .cv-entry { margin-top: 12px; }
-    .cv-entry header { display: flex; justify-content: space-between; gap: 16px; border: 0 !important; padding: 0; margin: 0 0 6px; }
-    .cv-entry h4 { margin: 0 0 .2rem; font-size: 1.05rem; }
-    .cv-entry .when, .cv-entry .role, .cv-entry .place { color: var(--muted); }
-    .cv-entry ul { margin: 8px 0 0; padding-left: 1.1rem !important; }
-    @media (max-width: 760px) {
-      .about-hero, .thread-grid, .cv-grid { grid-template-columns: 1fr; }
-      .about-photo img { width: min(230px, 70vw); }
-      .about-list { columns: 1; }
-      .about-lede { font-size: 1.12rem; }
-    }
-  </style>
+  <link href="css/site.css" rel="stylesheet" type="text/css">
 </head>
-<body id="page-top" class="about-page bg-stone-50 text-stone-900 font-sans">
-  <nav id="mainNav" class="fixed top-0 w-full bg-stone-800 text-stone-100 z-50 shadow-lg" aria-label="Site">
-    <div class="container mx-auto px-4">
-      <div class="flex justify-between items-center py-4">
-        <a class="text-stone-100 text-xl font-semibold font-adlam" href="index.html#page-top">Anish Thite</a>
-        <div class="hidden md:block" id="bs-example-navbar-collapse-1">
-          <ul class="flex space-x-6">
-            <li><a href="about.html" class="text-stone-100 hover:text-stone-300 transition-colors" aria-current="page">About</a></li>
-            <li><a href="projects.html" class="text-stone-100 hover:text-stone-300 transition-colors">Projects</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </nav>
-
-  <main id="about" class="about-main container mx-auto px-4">
-    <section class="about-hero">
-      <p class="about-kicker">About</p>
-      <h1>Anish Thite</h1>
-      <p class="about-lede">I build small tools, agent workflows, interactive explainers, and AI-adjacent toys. The common thread is making complicated systems feel usable enough to play with.</p>
-      <p>I am currently in SF, building around <a href="https://playscape.gg">playscape.gg</a> and making a lot of public experiments: shipping trackers, agent tooling, ambient web toys, simulations, and this portfolio cleanup.</p>
-      <nav class="link-stack" aria-label="Profile links">
-        <a href="https://github.com/anishthite">GitHub</a>
-        <a href="https://scholar.google.com/citations?hl=en&amp;user=HYCsOdoAAAAJ">Scholar</a>
-        <a href="https://linkedin.com/in/anishthite/">LinkedIn</a>
-        <a href="https://twitter.com/anishthite">X</a>
+<body id="page-top">
+  <main id="about">
+    <header class="site-header">
+      <p class="name"><a href="index.html">Anish Thite</a></p>
+      <nav class="jump" aria-label="Site">
+        <a href="about.html" aria-current="page">about</a>
+        <a href="projects.html">projects</a>
+        <a href="https://github.com/anishthite">github</a>
+        <a href="mailto:anishthite@gmail.com">email</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=HYCsOdoAAAAJ">scholar</a>
+        <a href="https://linkedin.com/in/anishthite/">linkedin</a>
+        <a href="https://twitter.com/anishthite">x</a>
       </nav>
-    </section>
+    </header>
 
-    <section class="about-section" aria-labelledby="threads-heading">
-      <h2 id="threads-heading">What I am doing now</h2>
-      <div class="thread-grid">
-        <article class="thread-card"><h3>Agent tools</h3><p>Configs, workflows, and tiny utilities for coding agents and AI-assisted building.</p></article>
-        <article class="thread-card"><h3>Playful software</h3><p>Small web apps, games, simulations, and social/product experiments that are quick to try.</p></article>
-        <article class="thread-card"><h3>Explainable artifacts</h3><p>Interactive pages that make technical ideas easier to understand without hiding the details.</p></article>
+    <h1 class="page-title page-head">about</h1>
+    <p>I build small tools, agent workflows, interactive explainers, and AI-adjacent toys. The common thread is making complicated systems feel usable enough to play with.</p>
+    <p>I am currently in SF, building around <a href="https://playscape.gg">playscape.gg</a> and making a lot of public experiments: shipping trackers, agent tooling, ambient web toys, simulations, and this portfolio cleanup.</p>
+
+    <section aria-labelledby="threads-heading">
+      <h2 id="threads-heading">what I am doing now</h2>
+      <div class="rows">
+        <article class="row"><h3 class="label">Agent tools</h3><p class="note">Configs, workflows, and tiny utilities for coding agents and AI-assisted building.</p></article>
+        <article class="row"><h3 class="label">Playful software</h3><p class="note">Small web apps, games, simulations, and social/product experiments that are quick to try.</p></article>
+        <article class="row"><h3 class="label">Explainable artifacts</h3><p class="note">Interactive pages that make technical ideas easier to understand without hiding the details.</p></article>
       </div>
     </section>
 
-    <section class="about-section" aria-labelledby="research-heading">
-      <h2 id="research-heading">Research background</h2>
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading">research background</h2>
       <p>Before the current tool-and-product phase, I worked around language models, evaluation, datasets, and evolutionary AutoML. Public research pages list work connected to EleutherAI's <em>The Pile</em> and <em>lm-evaluation-harness</em>, plus Georgia Tech / GTRI work on genetic programming, neural architecture search, and evolved SimGANs for ECG classification.</p>
-      <ul class="about-list">
+      <ul>
         <li>Language model datasets and evaluation</li>
         <li>Few-shot language model evaluation</li>
         <li>Evolutionary AutoML and genetic programming</li>
@@ -85,38 +48,46 @@
       </ul>
     </section>
 
-    <section class="about-section" aria-labelledby="working-style-heading">
-      <h2 id="working-style-heading">Taste</h2>
+    <section aria-labelledby="working-style-heading">
+      <h2 id="working-style-heading">taste</h2>
       <p>I like prototypes that teach you something quickly: one clear interaction, a weird edge case made visible, a system you can poke at, or a tool that makes shipping feel less abstract.</p>
     </section>
 
-    <section id="cv" class="about-section" aria-labelledby="cv-heading">
+    <section id="cv" aria-labelledby="cv-heading">
       <span id="portfolio" aria-hidden="true"></span>
-      <h2 id="cv-heading">CV</h2>
-      <p class="cv-contact"><strong>Anish Thite</strong> · <a href="mailto:anishthite@gmail.com">anishthite@gmail.com</a> · (203) 909-9118 · anishthite.github.io</p>
+      <h2 id="cv-heading">cv</h2>
+      <p class="blurb"><strong>Anish Thite</strong> · <a href="mailto:anishthite@gmail.com">anishthite@gmail.com</a> · (203) 909-9118 · anishthite.github.io</p>
 
-      <div class="cv-grid">
-        <article class="cv-panel">
-          <h3>Education</h3>
+      <div class="rows">
+        <article class="row">
+          <h3 class="label">Education</h3>
+          <div class="note">
           <p><strong>Georgia Institute of Technology</strong> — Atlanta, GA</p>
           <p>M.S. in Computer Science, Intelligence and Devices threads, expected May 2022. B.S., May 2021.</p>
           <p>Overall GPA: 3.78/4.00. Major GPA: 4.00/4.00.</p>
+          </div>
         </article>
-        <article class="cv-panel">
-          <h3>Skills</h3>
+        <article class="row">
+          <h3 class="label">Skills</h3>
+          <div class="note">
           <p><strong>Languages</strong> — Python, Java, Rust, C, Scala, Bash, JS.</p>
           <p><strong>Tools / OS</strong> — Git, AWS, GCP, Firebase, Docker, Linux, Windows, SQL, Slurm, CUDA.</p>
           <p><strong>Frameworks</strong> — Flask, Django, React, PyTorch, TensorFlow, NumPy, Pandas.</p>
+          </div>
         </article>
       </div>
 
-      <h3>Experience</h3>
-      <article class="cv-entry">
-        <header><div><h4>Amazon AWS Migration Hub Team</h4><p class="role">Software Design Intern · Boston, MA</p></div><p class="when">May 2021 – July 2021</p></header>
+      <h3>experience</h3>
+      <div class="rows">
+      <article class="row">
+        <p class="note">May 2021 – July 2021</p>
+        <div><h4>Amazon AWS Migration Hub Team</h4><p class="meta">Software Design Intern · Boston, MA</p>
         <ul><li>Worked on a data generation service for testing AWS Migration Hub recommendations.</li></ul>
+        </div>
       </article>
-      <article class="cv-entry">
-        <header><div><h4>Georgia Tech Research Institute</h4><p class="role">Graduate Research Assistant · Atlanta, GA</p></div><p class="when">January 2019 – Present</p></header>
+      <article class="row">
+        <p class="note">January 2019 – Present</p>
+        <div><h4>Georgia Tech Research Institute</h4><p class="meta">Graduate Research Assistant · Atlanta, GA</p>
         <ul>
           <li>Created GAN-based waveform generation and simulation systems.</li>
           <li>Used genetic programming to evolve machine learning models with the GTRI Evolutionary Auto-ML Framework.</li>
@@ -124,13 +95,17 @@
           <li>Out-performed Google AutoML on the Wikidetox toxic comment classification dataset.</li>
           <li>Student workshop paper, “Concurrent Neural Tree and Data Preprocessing AutoML for Image Classification,” accepted at GECCO 2021.</li>
         </ul>
+        </div>
       </article>
-      <article class="cv-entry">
-        <header><div><h4>The Agency (AI/ML Club)</h4><p class="role">External Relations Officer / President · Atlanta, GA</p></div><p class="when">January 2020 – May 2021</p></header>
+      <article class="row">
+        <p class="note">January 2020 – May 2021</p>
+        <div><h4>The Agency (AI/ML Club)</h4><p class="meta">External Relations Officer / President · Atlanta, GA</p>
         <ul><li>Served as sysadmin for the club server, lectured on NLP topics, coordinated guest lecturers, and advised project groups.</li></ul>
+        </div>
       </article>
-      <article class="cv-entry">
-        <header><div><h4>EleutherAI</h4><p class="role">Researcher / Software Engineer · Atlanta, GA</p></div><p class="when">July 2020 – Present</p></header>
+      <article class="row">
+        <p class="note">July 2020 – Present</p>
+        <div><h4>EleutherAI</h4><p class="meta">Researcher / Software Engineer · Atlanta, GA</p>
         <ul>
           <li>Contributed to replicating and open-sourcing GPT-3-style weights, and wrote an open-source codebase for language model evaluation.</li>
           <li>Worked on HTML and PDF text extraction and filtering for The Pile, one of the world’s largest text datasets.</li>
@@ -138,21 +113,27 @@
           <li><a href="https://arxiv.org/abs/2101.00027">arxiv.org/abs/2101.00027</a></li>
           <li><a href="https://github.com/EleutherAI/lm_evaluation_harness">github.com/EleutherAI/lm_evaluation_harness</a></li>
         </ul>
+        </div>
       </article>
-      <article class="cv-entry">
-        <header><div><h4>NLP and Computational Social Science Lab</h4><p class="role">Student Researcher · Atlanta, GA</p></div><p class="when">November 2019 – Present</p></header>
+      <article class="row">
+        <p class="note">November 2019 – Present</p>
+        <div><h4>NLP and Computational Social Science Lab</h4><p class="meta">Student Researcher · Atlanta, GA</p>
         <ul>
           <li>Worked under Dr. Diyi Yang on keyword-based neural humor generation and classification using transformers.</li>
           <li>Studied effects of humor on mental health and the COVID pandemic.</li>
         </ul>
+        </div>
       </article>
-      <article class="cv-entry">
-        <header><div><h4>High-Performance Architecture Lab</h4><p class="role">Student Researcher · Atlanta, GA</p></div><p class="when">August 2019 – December 2019</p></header>
+      <article class="row">
+        <p class="note">August 2019 – December 2019</p>
+        <div><h4>High-Performance Architecture Lab</h4><p class="meta">Student Researcher · Atlanta, GA</p>
         <ul>
           <li>Researched deep learning tasks on edge devices.</li>
           <li>Incorporated speech recognition and conversation models, including cosine-similarity response matching, on Raspberry Pis.</li>
         </ul>
+        </div>
       </article>
+      </div>
     </section>
   </main>
 </body>

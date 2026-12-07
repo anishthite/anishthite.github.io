@@ -7,55 +7,34 @@
 
   <title>Anish Thite - Post</title>
 
-  <link href="../css/paper.css" rel="stylesheet" type="text/css" />
+  <link href="../css/site.css" rel="stylesheet" type="text/css" />
 
   <!-- Markdown renderer + sanitizer -->
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.7/dist/purify.min.js"></script>
 </head>
 
-<body id="page-top" class="bg-stone-50 text-stone-900 font-sans">
-  <!-- NAV -->
-  <nav id="mainNav" class="fixed top-0 w-full bg-stone-800 text-stone-100 z-50 shadow-lg">
-    <div class="container mx-auto px-4">
-      <div class="flex justify-between items-center py-4">
-        <button type="button" class="md:hidden text-white">
-          <span class="sr-only">Toggle navigation</span> Menu <i class="fa fa-bars"></i>
-        </button>
-        <a class="text-stone-100 text-xl font-semibold font-adlam" href="../index.html#page-top">Anish Thite</a>
+<body id="page-top">
+  <main>
+    <header class="site-header">
+      <p class="name"><a href="../index.html">Anish Thite</a></p>
+      <nav class="jump" aria-label="Site">
+        <a href="../about.html">about</a>
+        <a href="../projects.html">projects</a>
+        <a href="https://github.com/anishthite">github</a>
+        <a href="mailto:anishthite@gmail.com">email</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=HYCsOdoAAAAJ">scholar</a>
+        <a href="https://linkedin.com/in/anishthite/">linkedin</a>
+        <a href="https://twitter.com/anishthite">x</a>
+      </nav>
+    </header>
 
-        <div class="hidden md:block">
-          <ul class="flex space-x-6">
-            <li><a href="../about.html#about" class="text-stone-100 hover:text-stone-300 transition-colors">About</a></li>
-            <li><a href="../projects.html" class="text-stone-100 hover:text-stone-300 transition-colors">Projects</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </nav>
+    <h1 id="page-title" class="page-title page-head">Loading…</h1>
+    <p id="page-date"></p>
+    <div id="include"><p>Loading content…</p></div>
 
-  <!-- Spacer so content clears the fixed nav -->
-  <div class="pt-12"></div>
-
-  <!-- MAIN -->
-  <section id="main" class="py-8">
-    <div class="container mx-auto px-4">
-      <div class="text-center mb-4">
-        <h1 id="page-title" class="text-4xl font-bold text-stone-900 font-adlam">Loading…</h1>
-      </div>
-      <p id="page-date" class="text-sm mb-8 text-center text-stone-500"></p>
-
-      <div id="include" class="indent-12 text-base lg:text-lg mx-auto max-w-4xl leading-relaxed">
-        <p>Rendering content…</p>
-      </div>
-    </div>
-  </section>
-
-  <noscript>
-    <div class="container mx-auto px-4">
-      <p class="text-red-700">This page requires JavaScript to render Markdown.</p>
-    </div>
-  </noscript>
+    <noscript><p class="err">This page requires JavaScript to render Markdown content.</p></noscript>
+  </main>
 
   <!-- PAGE SCRIPT: fetches Markdown, parses optional frontmatter, renders + styles -->
   <script>
