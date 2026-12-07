@@ -1,4 +1,4 @@
-/* Shared site styles. Tokens and base match thite.site (terminal-artifact-style);
+/* Shared site styles. Base follows thite.site (terminal-artifact-style), with AI 2040's colors;
    components for this site start at "site header". */
 
 /* ---------- fonts: Ioskeley Mono (OFL-1.1, Iosevka tuned to look like Berkeley Mono) ---------- */
@@ -15,59 +15,53 @@
   src: local("Ioskeley Mono Italic"), local("IoskeleyMono-Italic"), url("../fonts/IoskeleyMono-Italic.woff2") format("woff2");
 }
 
-/* ---------- tokens: light (kitty themes/light.conf) ---------- */
+/* ---------- tokens: light (AI 2040 palette: ivory, black, deep red) ---------- */
 :root {
   color-scheme: light;
   --font: "Term", "Ioskeley Mono",
           ui-monospace, "SF Mono", Menlo, monospace;
-  --features: "calt", "liga", "ss01", "ss02", "ss03", "ss04", "ss05", "ss06", "ss07", "ss08";
+  --features: "calt", "liga";
 
-  --bg: #FAFAFA;          /* background */
-  --surface: #F3F4F5;     /* lifted block: code, rows on hover */
-  --fg: #4C5054;          /* foreground */
-  --strong: #000000;      /* color0: headings, emphasis */
-  --muted: #646C75;       /* color7, darkened to pass AA */
-  --faint: #8A9199;       /* color8: decoration only, never body text */
-  --line: #E1E4E8;        /* hairline rules */
-  --line-strong: #C9CED4;
-  --selection: #D3E5F7;   /* selection_background */
-  --focus: #1C8CDC;
+  --bg: #fffff8;
+  --surface: #f6f5ea;     /* lifted block: code, rows on hover */
+  --fg: #111111;
+  --strong: #000000;
+  --muted: #666666;
+  --faint: #99978c;       /* decoration only, never body text */
+  --line: #e2e1d6;        /* hairline rules */
+  --line-strong: #000000;
+  --selection: #efd9d4;
+  --accent: #8b0000;
+  --focus: #8b0000;
 
-  /* ANSI accents. *-ink = text-safe (AA on --bg); plain = fills, borders, dots */
-  --blue: #1C8CDC;    --blue-ink: #156DAD;
-  --green: #6E9300;   --green-ink: #587500;
-  --yellow: #BE770E;  --yellow-ink: #96600B;
-  --red: #F51818;     --red-ink: #D40B0B;
-  --magenta: #9F75CA; --magenta-ink: #8452B5;
-  --cyan: #369777;    --cyan-ink: #2A7860;
+  --blue: #31566f;    --blue-ink: #31566f;
+  --green: #2a623d;   --green-ink: #2a623d;
+  --yellow: #c77400;  --yellow-ink: #955700;
+  --red: #8b0000;     --red-ink: #8b0000;
 }
 
-/* ---------- tokens: dark (kitty themes/dark.conf) ---------- */
+/* ---------- tokens: dark (same palette at night) ---------- */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #0D1117; --surface: #131A23; --fg: #C8D6E5; --strong: #E6EEF7;
-    --muted: #8998AB; --faint: #5B6B82; --line: #1E2938; --line-strong: #334C72;
-    --selection: #2A3F5F; --focus: #72B2FF;
-    --blue: #72B2FF;    --blue-ink: #72B2FF;
-    --green: #35C28A;   --green-ink: #35C28A;
-    --yellow: #F2B04C;  --yellow-ink: #F2B04C;
-    --red: #EE8484;     --red-ink: #EE8484;
-    --magenta: #D295FF; --magenta-ink: #D295FF;
-    --cyan: #3FD3FF;    --cyan-ink: #3FD3FF;
+    --bg: #12110f; --surface: #1c1a17; --fg: #e8e6dc; --strong: #fffff8;
+    --muted: #9c988c; --faint: #6b675d; --line: #2b2823; --line-strong: #8a867a;
+    --selection: #5c1414; --accent: #f07167; --focus: #f07167;
+    --blue: #8fb3cc;    --blue-ink: #8fb3cc;
+    --green: #7fb893;   --green-ink: #7fb893;
+    --yellow: #e0a04a;  --yellow-ink: #e0a04a;
+    --red: #f07167;     --red-ink: #f07167;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0D1117; --surface: #131A23; --fg: #C8D6E5; --strong: #E6EEF7;
-  --muted: #8998AB; --faint: #5B6B82; --line: #1E2938; --line-strong: #334C72;
-  --selection: #2A3F5F; --focus: #72B2FF;
-  --blue: #72B2FF;    --blue-ink: #72B2FF;
-  --green: #35C28A;   --green-ink: #35C28A;
-  --yellow: #F2B04C;  --yellow-ink: #F2B04C;
-  --red: #EE8484;     --red-ink: #EE8484;
-  --magenta: #D295FF; --magenta-ink: #D295FF;
-  --cyan: #3FD3FF;    --cyan-ink: #3FD3FF;
+  --bg: #12110f; --surface: #1c1a17; --fg: #e8e6dc; --strong: #fffff8;
+  --muted: #9c988c; --faint: #6b675d; --line: #2b2823; --line-strong: #8a867a;
+  --selection: #5c1414; --accent: #f07167; --focus: #f07167;
+  --blue: #8fb3cc;    --blue-ink: #8fb3cc;
+  --green: #7fb893;   --green-ink: #7fb893;
+  --yellow: #e0a04a;  --yellow-ink: #e0a04a;
+  --red: #f07167;     --red-ink: #f07167;
 }
 
 /* ---------- base ---------- */
@@ -81,7 +75,8 @@ body {
   font-feature-settings: var(--features);
   font-variant-ligatures: contextual common-ligatures;
   font-size: 15px;
-  line-height: 1.5;          /* prose; dense UI uses 1.3 = kitty cell_height 130% */
+  line-height: 1.55;
+  letter-spacing: -.025em;
   -webkit-font-smoothing: antialiased;
   font-synthesis: none;
   caret-color: var(--fg);
@@ -90,7 +85,7 @@ body {
 
 main { max-width: 88ch; margin: 0 auto; padding: 32px 16px 64px; }
 
-h1, h2, h3, h4 { color: var(--strong); font-weight: 500; line-height: 1.3; margin: 2em 0 .6em; letter-spacing: 0; }
+h1, h2, h3, h4 { color: var(--strong); font-weight: 500; line-height: 1.3; margin: 2em 0 .6em; letter-spacing: -.035em; }
 h1 { font-size: 1.6rem; margin-top: 0; }
 h2 { font-size: 1.15rem; }
 h3, h4 { font-size: 1rem; }
@@ -99,8 +94,8 @@ strong, b { color: var(--strong); font-weight: 500; }
 em, i { font-style: italic; }
 small, .muted { color: var(--muted); }
 
-a { color: var(--blue-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 3px; }
-a:hover { text-decoration-color: currentColor; }
+a { color: var(--strong); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
 :focus-visible { outline: 1px solid var(--focus); outline-offset: 2px; }
 
 hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
@@ -134,7 +129,7 @@ button {
   padding: 6px 12px; cursor: pointer;
 }
 button:hover { border-color: var(--fg); color: var(--strong); }
-button.primary { border-color: var(--blue); color: var(--blue-ink); }
+button.primary { border-color: var(--accent); color: var(--accent); }
 
 /* ---------- small helpers ---------- */
 .dense { line-height: 1.3; }
@@ -153,16 +148,17 @@ button.primary { border-color: var(--blue); color: var(--blue-ink); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
 /* ---------- site header ---------- */
-.site-header .name { margin: 0; color: var(--strong); font-size: 1.6rem; font-weight: 500; line-height: 1.3; }
+.site-header .name { margin: 0; color: var(--strong); font-size: 1.6rem; font-weight: 500; line-height: 1.3; letter-spacing: -.035em; }
 .site-header .name a { color: inherit; text-decoration: none; }
 nav.jump { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 20px 0 0; }
 nav.jump a { color: var(--muted); text-decoration: none; }
-nav.jump a:hover, nav.jump a:focus-visible, nav.jump a[aria-current="page"] { color: var(--strong); }
+nav.jump a:hover, nav.jump a:focus-visible, nav.jump a[aria-current="page"] { color: var(--accent); }
 .intro { margin: 28px 0 0; max-width: 72ch; }
 
 /* ---------- sections and rows ---------- */
 main section { margin-top: 44px; scroll-margin-top: 16px; }
 main section > h2, .page-title { font-size: 1.15rem; margin: 0 0 8px; }
+main section > h2 { color: var(--accent); }
 .page-head { margin-top: 44px; }
 .page-title + .blurb, h2 + .blurb { margin-top: -4px; }
 .blurb { color: var(--muted); margin: 0 0 12px; font-size: .9em; }
@@ -181,6 +177,7 @@ main section > h2, .page-title { font-size: 1.15rem; margin: 0 0 8px; }
   transition: background-color 120ms;
 }
 a.row:hover, a.row:focus-visible { background: var(--surface); }
+a.row:hover .label, a.row:focus-visible .label, .row .label a:hover { color: var(--accent); }
 .row .label { color: var(--strong); overflow-wrap: anywhere; }
 .row .label a { color: inherit; }
 .row .note { color: var(--muted); }
@@ -196,8 +193,8 @@ a.row:hover, a.row:focus-visible { background: var(--surface); }
 /* ---------- filters ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 16px 0 0; }
 .filters button { border: 0; border-radius: 0; padding: 0; color: var(--muted); }
-.filters button:hover { color: var(--strong); }
-.filters button[aria-pressed="true"] { color: var(--strong); text-decoration: underline; text-underline-offset: 5px; }
+.filters button:hover { color: var(--accent); }
+.filters button[aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
 
 /* ---------- essays ---------- */
 #page-date { color: var(--muted); margin: 0 0 24px; font-size: .9em; }
