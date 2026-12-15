@@ -30,8 +30,10 @@
     <header class="site-header">
       <h1 class="name"><a href="index.html">Anish Thite</a></h1>
       <nav class="jump" aria-label="Site">
+        <!-- hidden for now: research-only homepage
         <a href="about.html">about</a>
         <a href="projects.html">projects</a>
+        -->
         <a href="https://github.com/anishthite">github</a>
         <a href="mailto:anishthite@gmail.com">email</a>
         <a href="https://scholar.google.com/citations?hl=en&amp;user=HYCsOdoAAAAJ">scholar</a>
@@ -40,9 +42,9 @@
       </nav>
     </header>
 
-    <p class="intro">I build small software with a clear interaction: agent workflows, AI-adjacent toys, interactive explanations, and tools that make shipping feel concrete.</p>
+    <p class="intro" hidden>I build small software with a clear interaction: agent workflows, AI-adjacent toys, interactive explanations, and tools that make shipping feel concrete.</p>
 
-    <section aria-labelledby="threads-title">
+    <section aria-labelledby="threads-title" hidden>
       <h2 id="threads-title">current threads</h2>
       <div class="rows">
         <div class="row"><span class="label">Agent tooling and workflow ergonomics</span><span class="note">Configs, prompts, commands, review loops.</span></div>
@@ -51,7 +53,7 @@
       </div>
     </section>
 
-    <projects-section embedded></projects-section>
+    <projects-section embedded only="research"></projects-section>
   </main>
 
   <script src="js/projects-data.js"></script>
