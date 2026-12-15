@@ -86,7 +86,8 @@
     }
 
     renderByKind() {
-      this.innerHTML = kinds.map(kind => `
+      const only = this.getAttribute("only");
+      this.innerHTML = kinds.filter(kind => !only || kind.id === only).map(kind => `
         <section id="${kind.id}" aria-labelledby="${kind.id}-title">
           <h2 id="${kind.id}-title">${kind.title}</h2>
           <p class="blurb">${kind.blurb}</p>
